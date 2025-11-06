@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mdconvert"
+version = "0.1.0"
+description = "Ferramenta para traduzir e converter arquivos Markdown para outros formatos com limpeza automática de metadados."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  { name = "Abdiel Souza", email = "abdielcsouza@gmail.com" }
+]
+keywords = ["translation", "markdown", "converter", "pandoc", "automation"]
+
+dependencies = [
+  "pypandoc>=1.12",
+  "argparse",
+  "langchain",
+  "openai",
+]
+
+[project.scripts]
+mdconvert = "mdconvert.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["mdconvert"]

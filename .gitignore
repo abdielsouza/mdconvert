@@ -1,0 +1,4 @@
+venv
+mdconvert/__pycache__
+dist
+mdconvert/mdconvert.egg-info
